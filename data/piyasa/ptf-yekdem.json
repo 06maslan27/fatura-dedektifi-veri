@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "EPİAŞ piyasa verisi",
-  "generatedAt": "2026-11-29T13:34:26+00:00",
+  "generatedAt": "2026-11-30T15:46:39+00:00",
   "disclaimer": "Bu dosya EPİAŞ Şeffaflık Platformu'ndan otomatik çekilen kamuya açık piyasa verisidir. Uygulama yalnızca bu dosyayı indirir; EPİAŞ'a kullanıcı verisi gönderilmez.",
   "priceSeries": [
     {
@@ -9,14 +9,6 @@
       "name": "PTF (günlük ağırlıklı ortalama)",
       "unit": "TL/kWh",
       "points": [
-        {
-          "date": "2026-08-31",
-          "price": "2.675609"
-        },
-        {
-          "date": "2026-09-01",
-          "price": "3.363881"
-        },
         {
           "date": "2026-09-02",
           "price": "3.342369"
@@ -372,6 +364,14 @@
         {
           "date": "2026-11-29",
           "price": "2.015163"
+        },
+        {
+          "date": "2026-11-30",
+          "price": "2.900207"
+        },
+        {
+          "date": "2026-12-01",
+          "price": "3.164771"
         }
       ],
       "source": "EPİAŞ Şeffaflık Platformu · gün öncesi piyasası takas fiyatı (MCP)",
@@ -421,13 +421,6 @@
       "unitCostPerMwh": "393.75",
       "actual": false,
       "source": "EPDK Kurul Kararı 14718 / 02.07.2026 — 2026 öngörülen YEKDEM maliyeti (revize)"
-    },
-    {
-      "year": 2026,
-      "month": 8,
-      "unitCostPerMwh": "397.98",
-      "actual": true,
-      "source": "EPİAŞ Şeffaflık Platformu · YEKDEM birim maliyeti (gerçekleşen)"
     },
     {
       "year": 2026,
