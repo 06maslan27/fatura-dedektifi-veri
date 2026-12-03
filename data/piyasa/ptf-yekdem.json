@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "EPİAŞ piyasa verisi",
-  "generatedAt": "2026-12-01T22:52:00+00:00",
+  "generatedAt": "2026-12-03T03:59:31+00:00",
   "disclaimer": "Bu dosya EPİAŞ Şeffaflık Platformu'ndan otomatik çekilen kamuya açık piyasa verisidir. Uygulama yalnızca bu dosyayı indirir; EPİAŞ'a kullanıcı verisi gönderilmez.",
   "priceSeries": [
     {
@@ -9,10 +9,6 @@
       "name": "PTF (günlük ağırlıklı ortalama)",
       "unit": "TL/kWh",
       "points": [
-        {
-          "date": "2026-09-03",
-          "price": "2.929847"
-        },
         {
           "date": "2026-09-04",
           "price": "2.968116"
@@ -372,6 +368,10 @@
         {
           "date": "2026-12-02",
           "price": "3.217223"
+        },
+        {
+          "date": "2026-12-03",
+          "price": "3.235479"
         }
       ],
       "source": "EPİAŞ Şeffaflık Platformu · gün öncesi piyasası takas fiyatı (MCP)",
